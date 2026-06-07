@@ -131,3 +131,13 @@ If you use CogBench or our construction framework, please cite:
   journal={Findings of ACL}
 }
 ```
+
+## 🌟Star History
+
+<a href="https://www.star-history.com/?repos=kg-bnu%2FCogBench&type=date&logscale=&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kg-bnu/CogBench&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kg-bnu/CogBench&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=kg-bnu/CogBench&type=date&legend=top-left" />
+ </picture>
+</a>

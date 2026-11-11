@@ -31,8 +31,7 @@
   <strong>CogBench</strong> is a benchmark  to assess the cognitive alignment capabilities of Large Language models in educational question answering
 </p>
 
-
-<img width="1271" height="523" alt="framework" src="https://github.com/user-attachments/assets/5c71cfab-e078-4ad9-9bbc-b89b46ff4225" />
+<img width="1077" height="563" alt="image" src="https://github.com/user-attachments/assets/fd2c48f3-bb84-4320-9b29-867a690dbf1f" />
 
 
 ## 🔥 Highlights
@@ -107,7 +106,10 @@ python -m evaluation.evaluate_response --model_name gpt-5-nano-2025-08-07
 python -m evaluation.find_knowledge_used --model_name gpt-5-nano-2025-08-07
 python -m evaluation.calculate_metrics --model_name gpt-5-nano-2025-08-07
 ```
+## 🌸 Updata
+[2026.11.11] 🌸 We release the full QA pair in [huggingface QA](https://huggingface.co/datasets/realEthanTLu/CogBench)
 
+[2026.11.11] 🐱 We release the full CAKG in [huggingface CAKG](https://huggingface.co/datasets/realEthanTLu/CogBench)
 
 
 ## 📬 Contact
